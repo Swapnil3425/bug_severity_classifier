@@ -1,0 +1,34 @@
+# Virtual environments & local config
+venv/
+.venv/
+env/
+.env
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# Logs & OS / editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw & processed datasets / generated experiment outputs
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+
+# Fitted model binaries, legacy figures, & paper PDFs
+/models/*
+!/models/.gitkeep
+/figures/
+/reports/figures/*.pdf

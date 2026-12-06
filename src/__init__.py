@@ -1,0 +1,1 @@
+"""Bug severity project package."""
